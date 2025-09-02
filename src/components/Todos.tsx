@@ -1,6 +1,6 @@
 import { useSearchParams } from "react-router-dom";
 import { useTodos } from "../store/todosStore";
-import Todo from "./Todo";
+import TodoTask from "./Todo";
 
 function Todos() {
   const { todos } = useTodos();
@@ -28,7 +28,7 @@ function Todos() {
       {filteredTodos.length === 0 ? (
         <p className="text-center text-gray-500 py-4">No tasks to display.</p>
       ) : (
-        filteredTodos.map((todo) => <Todo key={todo.id} todo={todo} />)
+        filteredTodos.map((todo) => <TodoTask key={todo.id} todo={todo} />)
       )}
     </div>
   );

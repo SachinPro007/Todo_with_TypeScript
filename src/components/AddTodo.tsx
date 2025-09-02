@@ -11,17 +11,6 @@ function AddTodo() {
     setTodo("");
   }
 
-  // <form onSubmit={handleFormSubmit}>
-  //   <input
-  //     type="text"
-  //     name="todo"
-  //     required
-  //     value={todo}
-  //     onChange={(e) => setTodo(e.target.value)}
-  //   />
-  //   <button type="submit">Add Todo</button>
-  // </form>;
-
   return (
     <form
       onSubmit={handleFormSubmit}

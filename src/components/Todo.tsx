@@ -1,7 +1,11 @@
 // import React from "react";
-import { useTodos } from "../store/todosStore";
+import { useTodos, type Todo } from "../store/todosStore";
 
-function Todo({ todo }) {
+interface TodoProps {
+  todo: Todo
+}
+
+function TodoTask({ todo } : TodoProps) {
   const { toggleStatus, deleteTodo } = useTodos();
   return (
     <div
@@ -36,7 +40,7 @@ function Todo({ todo }) {
   );
 }
 
-export default Todo;
+export default TodoTask;
 
 const CheckCircle = () => (
   <svg

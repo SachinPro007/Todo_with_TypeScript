@@ -15,8 +15,6 @@ export interface Todo {
 }
 
 interface TodosContext {
-  activeTab: string;
-  handleTab: (tab: string) => void
   todos: Todo[];
   handleAddTodo: (task: string) => void;
   toggleStatus: (id: number) => void;
@@ -25,10 +23,6 @@ interface TodosContext {
 
 export const TodosProvider = ({ children }: TodosProviderProp) => {
   const [todos, setTodos] = useState<Todo[]>(getTodosFromLocal() || []);
-  const [activeTab, setActiveTab] = useState("All")
-  const handleTab = (tab: string) => {
-    setActiveTab(tab)
-  }
   
   useEffect(() => {
     setTodosInLocal(todos)
@@ -56,7 +50,7 @@ export const TodosProvider = ({ children }: TodosProviderProp) => {
   }
 
   return (
-    <todosContext.Provider value={{ todos, handleAddTodo, toggleStatus, deleteTodo, activeTab, handleTab }}>
+    <todosContext.Provider value={{ todos, handleAddTodo, toggleStatus, deleteTodo }}>
       {children}
     </todosContext.Provider>
   );

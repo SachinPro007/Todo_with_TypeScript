@@ -17,11 +17,11 @@ const NavActionTab = () => {
           to={`/?tab=${item.filter}`}
           key={item.filter}
           className={`py-2 px-4 rounded-lg text-sm font-medium transition-all duration-300
-                        ${
-                          tab === item.filter
-                            ? "bg-blue-600 text-white shadow-md"
-                            : "bg-transparent text-gray-600 hover:bg-gray-200"
-                        }`}
+            ${
+              tab === item.filter
+                ? "bg-blue-600 text-white shadow-md"
+                : "bg-transparent text-gray-600 hover:bg-gray-200"
+            }`}
         >
           {item.name}
         </Link>
