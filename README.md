@@ -1,5 +1,5 @@
 # React Todo App
-This is a simple, Todo application built in React TypeScript with. The app features a clean, light-themed user interface and provides basic functionality for managing a list of tasks.
+This is a simple, Todo application built in React with TypeScript. The app features a clean, light-themed user interface and provides basic functionality for managing a list of tasks.
 
 ## Features
 * Add Tasks: Add new tasks to your list.
